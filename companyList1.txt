@@ -1,0 +1,67 @@
+1
+Walmart
+Retailing
+Bentonville AR
+572754 13673 2300000
+2
+Amazon 
+Retailing
+Seattle WA
+469822 33364 1608000
+3
+Apple 
+Technology
+Cupertino CA
+365817 94680 154000
+4
+CVS Health
+Health Care
+Woonsocket RI
+292111 7910 258000
+5
+UnHealth Care
+Minnetonka MN
+Health Group
+287597 17285 350000
+14
+Microsoft
+Technology
+Redmond WA
+168088 61271 181000
+25
+General Motors
+Motor Vehicles & Parts
+Detroit MI
+127004 10019 157000
+31
+Dell Technologies
+Technology
+Round Rock TX
+106995 5563 133000
+46
+Intel
+Technology
+Santa Clara CA
+79024 19868 121100
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
